@@ -1,0 +1,15 @@
+{
+  "daily_rows": 131472,
+  "daily_unique_states_uts": 36,
+  "daily_start_date": "2013-01-01",
+  "daily_end_date": "2022-12-31",
+  "daily_missing_cells": 0,
+  "annual_rows": 360,
+  "death_rows": 360,
+  "population_rows": 36,
+  "merged_rows": 360,
+  "merged_unique_states_uts": 36,
+  "merged_years": 10,
+  "merged_missing_death_state_years": 16,
+  "merged_missing_population_states": 4
+}

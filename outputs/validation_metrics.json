@@ -1,0 +1,100 @@
+{
+  "selected_k": 5,
+  "daily_rows": 131472,
+  "states_uts": 36,
+  "years": "2013\u20132022",
+  "k_sweep": [
+    {
+      "k": 3,
+      "silhouette": 0.3417,
+      "calinski_harabasz": 76275.8,
+      "davies_bouldin": 0.9472
+    },
+    {
+      "k": 4,
+      "silhouette": 0.3448,
+      "calinski_harabasz": 79075.6,
+      "davies_bouldin": 0.9689
+    },
+    {
+      "k": 5,
+      "silhouette": 0.3459,
+      "calinski_harabasz": 84388.3,
+      "davies_bouldin": 0.8888
+    },
+    {
+      "k": 6,
+      "silhouette": 0.3236,
+      "calinski_harabasz": 85249.0,
+      "davies_bouldin": 0.9421
+    }
+  ],
+  "algorithm_comparison": [
+    {
+      "algorithm": "K-Means (k=5)",
+      "clusters_found": 5,
+      "noise_pct": 0.0,
+      "silhouette": 0.3459,
+      "davies_bouldin": 0.9052
+    },
+    {
+      "algorithm": "Gaussian Mixture (k=5)",
+      "clusters_found": 5,
+      "noise_pct": 0.0,
+      "silhouette": 0.2139,
+      "davies_bouldin": 1.4222
+    },
+    {
+      "algorithm": "Agglomerative Ward (k=5)",
+      "clusters_found": 5,
+      "noise_pct": 0.0,
+      "silhouette": 0.2991,
+      "davies_bouldin": 0.9854
+    },
+    {
+      "algorithm": "DBSCAN (eps=0.85, min=25)",
+      "clusters_found": 1,
+      "noise_pct": 0.28,
+      "silhouette": null,
+      "davies_bouldin": null
+    }
+  ],
+  "stability": {
+    "bootstrap_ari_mean": 0.9916,
+    "bootstrap_ari_std": 0.0035,
+    "bootstrap_ari_min": 0.9846,
+    "temporal_split_ari": 0.9689
+  },
+  "outcome_separation": {
+    "kruskal_wallis_deaths_H": 37.3287,
+    "kruskal_wallis_deaths_p": 3.920458432423696e-08,
+    "kruskal_wallis_rates_H": 35.0982,
+    "kruskal_wallis_rates_p": 1.1614093944334157e-07,
+    "valid_death_state_years": 344,
+    "valid_rate_state_years": 320
+  },
+  "baseline_comparison": {
+    "baseline_rule": "Daily Max Temperature >= 40.0\u00b0C (simplified fixed threshold, not full IMD heatwave criteria)",
+    "t40_days_total": 3535,
+    "regime_high_stress_days_total": 71507,
+    "high_stress_days_below_40c": 67975,
+    "pct_high_stress_missed_by_40c": 95.06,
+    "baseline_spearman_deaths": 0.5961,
+    "baseline_spearman_deaths_p": 1.7661591925015162e-34,
+    "baseline_spearman_rate": 0.5459,
+    "regime_spearman_deaths": 0.5395,
+    "regime_spearman_deaths_p": 2.2453552237355904e-27,
+    "regime_spearman_rate": 0.4355,
+    "hidden_fatal_state_years_count": 26,
+    "hidden_fatal_deaths_total": 1437,
+    "hidden_fatal_top_states": {
+      "Maharashtra": 867,
+      "West Bengal": 217,
+      "Odisha": 175,
+      "Jharkhand": 106,
+      "Telangana": 43,
+      "Karnataka": 17,
+      "Tripura": 12
+    }
+  }
+}
