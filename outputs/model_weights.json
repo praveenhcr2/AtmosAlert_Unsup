@@ -1,0 +1,131 @@
+{
+  "features": [
+    "temperature_2m_mean",
+    "temperature_2m_max",
+    "apparent_temperature_max",
+    "relative_humidity_2m_mean",
+    "wind_speed_10m_mean",
+    "wet_bulb_temperature_2m_mean"
+  ],
+  "scaler_mean": [
+    23.47582603139832,
+    28.25471050870147,
+    30.983560758184254,
+    73.10533801874163,
+    2.38307312583668,
+    19.68037833150785
+  ],
+  "scaler_scale": [
+    7.5716826870944285,
+    7.2555587765364535,
+    9.21517129089914,
+    14.702901884455335,
+    1.4720215379902668,
+    7.112769074360543
+  ],
+  "cluster_centers": [
+    [
+      0.4999191231653523,
+      0.13731114019642152,
+      0.2248703981221592,
+      0.5603840275899885,
+      1.9763326263673282,
+      0.697463514712876
+    ],
+    [
+      -0.8433406289388197,
+      -0.7215267580394042,
+      -0.8326079416157139,
+      0.13348734834325957,
+      -0.5490813615317681,
+      -0.8007204475075171
+    ],
+    [
+      0.48607455626650486,
+      0.394307332674221,
+      0.5713522065356796,
+      0.4021718169093359,
+      -0.20522677941026574,
+      0.6279025972005364
+    ],
+    [
+      -3.179568225159266,
+      -3.1864114486440416,
+      -3.0741950880162374,
+      -0.26664364759806497,
+      -0.8729726747847153,
+      -3.1792799537202203
+    ],
+    [
+      0.7569680315673302,
+      1.066179104647964,
+      0.7138907157997044,
+      -1.7276307324988056,
+      0.18672081770038587,
+      0.13257631675632148
+    ]
+  ],
+  "profiles": {
+    "4": {
+      "regime_id": 4,
+      "name": "Dry Extreme Heat",
+      "short_name": "Dry Extreme",
+      "severity": "Critical",
+      "color": "#ef4444",
+      "endangered_populations": [
+        "Outdoor agricultural, construction & brick-kiln workers",
+        "Elderly & infants in poorly ventilated housing",
+        "Semi-arid & northern/central plains populations (heatstroke risk)"
+      ],
+      "advisory": "Issue Red/Orange Heat Advisory. Halt peak-afternoon outdoor labor (11:00\u201316:00), deploy mobile ORS & cooling shelters, and trigger hospital heat-stroke readiness."
+    },
+    "2": {
+      "regime_id": 2,
+      "name": "Humid Wet-Bulb Stress",
+      "short_name": "Humid Stress",
+      "severity": "High",
+      "color": "#f97316",
+      "endangered_populations": [
+        "Coastal, deltaic & eastern/southern urban residents (impaired sweat evaporation)",
+        "Outdoor street vendors, port/dock & transit workers",
+        "Individuals with cardiovascular, renal, or respiratory comorbidities"
+      ],
+      "advisory": "Trigger Wet-Bulb / Apparent-Temp Warning even if air temp < 40\u00b0C. Emphasize shaded ventilation, electric fans + misting, and hydration breaks."
+    },
+    "0": {
+      "regime_id": 0,
+      "name": "Warm Moderate Stress",
+      "short_name": "Warm Moderate",
+      "severity": "Moderate",
+      "color": "#eab308",
+      "endangered_populations": [
+        "Heat-unacclimated populations during early-summer transitions",
+        "School children & midday commuters",
+        "Dense urban heat-island neighborhoods"
+      ],
+      "advisory": "Issue Yellow Watch. Promote hydration, light clothing, and pre-season heat action readiness."
+    },
+    "1": {
+      "regime_id": 1,
+      "name": "Cool / Benign Baseline",
+      "short_name": "Mild / Cool",
+      "severity": "Low",
+      "color": "#059669",
+      "endangered_populations": [
+        "Minimal heat-stress burden; standard seasonal cold-weather precautions in alpine/northern zones"
+      ],
+      "advisory": "No heatwave warning required. Maintain baseline meteorological monitoring."
+    },
+    "3": {
+      "regime_id": 3,
+      "name": "Cool Alpine Regime",
+      "short_name": "Cool Alpine",
+      "severity": "Low",
+      "color": "#10b981",
+      "endangered_populations": [
+        "Minimal heat-stress burden; standard seasonal cold-weather precautions in alpine/northern zones"
+      ],
+      "advisory": "No heatwave warning required. Maintain baseline meteorological monitoring."
+    }
+  }
+}
