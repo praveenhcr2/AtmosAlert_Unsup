@@ -1,4 +1,4 @@
-# ThermoWatch · SIH26083: Heat Stress Regime Discovery for Early Warning
+# AtmosAlert · SIH26083: Heat Stress Regime Discovery for Early Warning
 
 **Smart India Hackathon 2026 | PS ID: SIH26083 | Ministry of Earth Sciences (MoES)**
 
